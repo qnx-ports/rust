@@ -35,6 +35,12 @@ inherits = "release"
 debug = 2
 
 [patch.'crates-io']
+ctrlc = { git = "https://github.com/qnx-ports/rust-ctrlc", branch = "qnx-3.5.2" }
+nix = { git = "https://github.com/qnx-ports/nix", branch = "qnx-0.31.3" }
+rustix = { git = "https://github.com/qnx-ports/rustix", branch = "qnx-1.1.4" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.3.4" }
+getrandom_0217 = { package = "getrandom", git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.2.17" }
+
 # rowan = { path = "../rowan" }
 
 # line-index = { path = "lib/line-index" }

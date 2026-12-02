@@ -379,7 +379,7 @@ checksum = "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
 [[package]]
 name = "libc"
 version = "0.2.190"
-source = "git+https://github.com/qnx-ports/libc-rs.git?branch=qnx-0.2.190#0a64510a034d7e91e7fa53deb27d198b10844078"
+source = "git+https://github.com/qnx-ports/libc-rs?branch=qnx-0.2.190#0a64510a034d7e91e7fa53deb27d198b10844078"
 
 [[package]]
 name = "linux-raw-sys"

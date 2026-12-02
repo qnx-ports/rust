@@ -5095,7 +5095,7 @@ dependencies = [
 [[package]]
 name = "rustix"
 version = "1.1.4"
-source = "git+https://github.com/qnx-ports/rustix?branch=qnx-1.1.4#f2f50adc150c59720378f3d27b1645e39662d4d0"
+source = "git+https://github.com/qnx-ports/rustix?branch=qnx-1.1.4#50337c222ce9301bf1e5fd6688a5b6f5c16e286a"
 dependencies = [
  "bitflags",
  "errno",
