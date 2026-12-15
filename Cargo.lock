@@ -538,10 +538,9 @@ version = "0.1.0"
 [[package]]
 name = "cc"
 version = "1.4.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "509591b7bcd67f4ef775afad7662703b4935daaa6ec0e5605cfb1090b32a2b6d"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.4.3#43f74d54e20f6d3bd5b63c721c0a946d99200fca"
 dependencies = [
- "find-msvc-tools",
+ "find-msvc-tools 0.1.11",
  "jobserver",
  "libc",
  "shlex 2.0.1",
@@ -1004,12 +1003,11 @@ dependencies = [
 
 [[package]]
 name = "ctrlc"
-version = "3.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "73736a89c4aff73035ba2ed2e565061954da00d4970fc9ac25dcc85a2a20d790"
+version = "3.5.2"
+source = "git+https://github.com/qnx-ports/rust-ctrlc?branch=qnx-3.5.2#9efae1a4e166726a78a06a8172cacbc7db455929"
 dependencies = [
  "dispatch2",
- "nix 0.30.1",
+ "nix",
  "windows-sys 0.61.2",
 ]
 
@@ -1375,12 +1373,11 @@ dependencies = [
 
 [[package]]
 name = "errno"
-version = "0.3.14"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
+version = "0.3.13"
+source = "git+https://github.com/qnx-ports/rust-errno?branch=qnx-0.3.13#e98ab373ecbf3a48ce372f1eb3c3897a9af650a3"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1423,20 +1420,23 @@ dependencies = [
 
 [[package]]
 name = "filetime"
-version = "0.2.27"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f98844151eee8917efc50bd9e8318cb963ae8b297431495d3f758616ea5c57db"
+version = "0.2.29"
+source = "git+https://github.com/qnx-ports/filetime?branch=qnx-0.2.29#8a0d020ae97e9f988bf235fe0455cbd8405cc46e"
 dependencies = [
  "cfg-if",
  "libc",
- "libredox",
 ]
 
 [[package]]
 name = "find-msvc-tools"
 version = "0.1.11"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.4.3#43f74d54e20f6d3bd5b63c721c0a946d99200fca"
+
+[[package]]
+name = "find-msvc-tools"
+version = "0.1.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d45db016d36b838f563236e9193d0ee6ce38f3f68b6c94e914b4929c96bbb890"
+checksum = "f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277"
 
 [[package]]
 name = "flate2"
@@ -1589,8 +1589,7 @@ dependencies = [
 [[package]]
 name = "getrandom"
 version = "0.3.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "26145e563e54f2cadc477553f1ec5ee650b00862f0a58bcd12cbdc5f0ea2d2f4"
+source = "git+https://github.com/qnx-ports/getrandom-rs?branch=qnx-0.3.3#329541415e8bf550d46e175fa1136e43670544c2"
 dependencies = [
  "cfg-if",
  "libc",
@@ -1601,8 +1600,7 @@ dependencies = [
 [[package]]
 name = "getrandom"
 version = "0.4.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+source = "git+https://github.com/qnx-ports/getrandom-rs?branch=qnx-0.4.3#6b863445c8880fc0cac1193bb88d0d051afa8fd4"
 dependencies = [
  "cfg-if",
  "libc",
@@ -2312,8 +2310,7 @@ dependencies = [
 [[package]]
 name = "libloading"
 version = "0.9.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60"
+source = "git+https://github.com/qnx-ports/rust_libloading?branch=qnx-0.9.0#24d92e43746c9a2c8888faee3b16262e04bcfffa"
 dependencies = [
  "cfg-if",
  "windows-link 0.2.1",
@@ -2333,7 +2330,6 @@ checksum = "416f7e718bdb06000964960ffa43b4335ad4012ae8b99060261aa4a8088d5ccb"
 dependencies = [
  "bitflags",
  "libc",
- "redox_syscall",
 ]
 
 [[package]]
@@ -2378,9 +2374,9 @@ dependencies = [
 
 [[package]]
 name = "linux-raw-sys"
-version = "0.11.0"
+version = "0.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "df1d3c3b53da64cf5760482273a98e575c651a67eec7f77df96b5b642de8f039"
+checksum = "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53"
 
 [[package]]
 name = "litemap"
@@ -2551,7 +2547,7 @@ dependencies = [
  "libloading",
  "measureme",
  "mio",
- "nix 0.31.3",
+ "nix",
  "rand 0.10.1",
  "regex",
  "rustc_version",
@@ -2594,21 +2590,8 @@ checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
 
 [[package]]
 name = "nix"
-version = "0.30.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "74523f3a35e05aba87a1d978330aef40f67b0304ac79c1c00b294c9830543db6"
-dependencies = [
- "bitflags",
- "cfg-if",
- "cfg_aliases",
- "libc",
-]
-
-[[package]]
-name = "nix"
 version = "0.31.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+source = "git+https://github.com/qnx-ports/nix?branch=qnx-0.31.3#5eae263195506dedf2f17e61cd74b91b3e2d66c5"
 dependencies = [
  "bitflags",
  "cfg-if",
@@ -3824,7 +3807,7 @@ dependencies = [
  "ar_archive_writer",
  "bitflags",
  "bstr",
- "find-msvc-tools",
+ "find-msvc-tools 0.1.17",
  "itertools",
  "libc",
  "object 0.39.1",
@@ -5048,7 +5031,7 @@ dependencies = [
 name = "rustc_windows_rc"
 version = "0.0.0"
 dependencies = [
- "find-msvc-tools",
+ "find-msvc-tools 0.1.17",
 ]
 
 [[package]]
@@ -5168,9 +5151,8 @@ dependencies = [
 
 [[package]]
 name = "rustix"
-version = "1.1.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd15f8a2c5551a84d56efdc1cd049089e409ac19a3072d5037a17fd70719ff3e"
+version = "1.1.4"
+source = "git+https://github.com/qnx-ports/rustix?branch=qnx-1.1.4#50337c222ce9301bf1e5fd6688a5b6f5c16e286a"
 dependencies = [
  "bitflags",
  "errno",
@@ -5417,6 +5399,7 @@ dependencies = [
 name = "shim_utils"
 version = "0.0.0"
 dependencies = [
+ "libc",
  "tempfile",
 ]
 

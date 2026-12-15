@@ -41,8 +41,7 @@ dependencies = [
 [[package]]
 name = "cc"
 version = "1.4.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "509591b7bcd67f4ef775afad7662703b4935daaa6ec0e5605cfb1090b32a2b6d"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.4.3#43f74d54e20f6d3bd5b63c721c0a946d99200fca"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -92,8 +91,7 @@ dependencies = [
 [[package]]
 name = "find-msvc-tools"
 version = "0.1.11"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d45db016d36b838f563236e9193d0ee6ce38f3f68b6c94e914b4929c96bbb890"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.4.3#43f74d54e20f6d3bd5b63c721c0a946d99200fca"
 
 [[package]]
 name = "foldhash"
